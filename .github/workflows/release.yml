@@ -91,6 +91,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Sync Cargo.lock with Cargo.toml
+        run: cargo metadata --format-version 1 --manifest-path src-tauri/Cargo.toml >/dev/null
+
       - name: Build and publish release
         uses: tauri-apps/tauri-action@v1
         env:
