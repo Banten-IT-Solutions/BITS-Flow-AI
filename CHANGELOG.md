@@ -3,6 +3,13 @@
 All notable changes to BITS Flow AI are documented here. The format follows Keep a Changelog
 and the project uses semantic versioning.
 
+## [1.6.7](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/compare/1.6.6...1.6.7) (2027-01-01)
+
+
+### Bug Fixes
+
+* **updater:** use ureq v3 into_body().into_reader() ([#10](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/issues/10)) ([1e791d5](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/commit/1e791d5301432e778f5ac261b2ab571838d1a349))
+
 ## [1.6.6](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/compare/1.6.5...1.6.6) (2026-11-12)
 
 
