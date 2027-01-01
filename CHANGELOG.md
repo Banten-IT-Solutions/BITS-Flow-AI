@@ -3,6 +3,13 @@
 All notable changes to BITS Flow AI are documented here. The format follows Keep a Changelog
 and the project uses semantic versioning.
 
+## [1.6.9](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/compare/1.6.8...1.6.9) (2027-01-01)
+
+
+### Bug Fixes
+
+* **release:** sync Cargo.lock before tauri build version check ([#12](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/issues/12)) ([17517c7](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/commit/17517c7a89bb4a2d620c4cb882cd1d1feee5e792))
+
 ## [1.6.8](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/compare/1.6.7...1.6.8) (2027-01-01)
 
 
