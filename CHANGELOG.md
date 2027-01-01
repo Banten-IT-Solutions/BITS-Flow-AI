@@ -3,6 +3,13 @@
 All notable changes to BITS Flow AI are documented here. The format follows Keep a Changelog
 and the project uses semantic versioning.
 
+## [1.6.8](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/compare/1.6.7...1.6.8) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** align tauri and tauri-plugin-dialog minors with npm packages ([#11](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/issues/11)) ([e18bc21](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/commit/e18bc21511df3744da31e19a8e15236188333bb9))
+
 ## [1.6.7](https://github.com/Banten-IT-Solutions/BITS-Flow-AI/compare/1.6.6...1.6.7) (2027-01-01)
 
 
