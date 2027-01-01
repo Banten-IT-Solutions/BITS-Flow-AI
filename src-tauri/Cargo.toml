@@ -25,9 +25,9 @@ ureq = "3"
 base64 = "0.23"
 
 # GTK layout fix for persona child webviews (Window::default_vbox packing).
-# Must match the gtk version tauri/wry already links (0.18.x).
+# Must match the gtk version tauri/wry already links (0.19.x).
 [target.'cfg(target_os = "linux")'.dependencies]
-gtk = "0.18"
+gtk = "0.19"
 
 # Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration
 [profile.release]
