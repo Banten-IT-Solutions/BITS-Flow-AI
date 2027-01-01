@@ -159,7 +159,7 @@ pub fn install_deb_update(url: String) -> Result<(), String> {
             return Err("could not create temp file for update download".into());
         };
         let download = ureq::get(&url).call().map_err(|e| e.to_string())?;
-        let mut reader = download.into_reader();
+        let mut reader = download.into_body().into_reader();
         let mut buffer = [0u8; 16 * 1024];
         let mut total: u64 = 0;
         loop {
